@@ -1,0 +1,184 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: C:/Users/Jessica Maria Mamuri/Downloads/abc-university-enrollment-poc-updated (1)/abc-university-enrollment-poc/tests/k6/baseline-500rps.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 400 max VUs, 1m0s max duration (incl. graceful stop):
+              * peak_load: 500.00 iterations/s for 30s (maxVUs: 150-400, gracefulStop: 30s)
+
+
+Run         [ 100% ] setup()
+peak_load   [   0% ]
+
+Run         [ 100% ] setup()
+peak_load   [   0% ]
+
+running (0m02.6s), 173/174 VUs, 0 complete and 0 interrupted iterations
+peak_load   [   1% ] 174/174 VUs  00.4s/30s  500.00 iters/s
+
+running (0m03.6s), 317/318 VUs, 0 complete and 0 interrupted iterations
+peak_load   [   5% ] 317/318 VUs  01.4s/30s  500.00 iters/s
+
+running (0m04.6s), 400/400 VUs, 0 complete and 0 interrupted iterations
+peak_load   [   8% ] 400/400 VUs  02.4s/30s  500.00 iters/s
+
+running (0m05.6s), 400/400 VUs, 7 complete and 0 interrupted iterations
+peak_load   [  11% ] 400/400 VUs  03.4s/30s  500.00 iters/s
+
+running (0m06.6s), 400/400 VUs, 17 complete and 0 interrupted iterations
+peak_load   [  15% ] 400/400 VUs  04.4s/30s  500.00 iters/s
+
+running (0m07.6s), 400/400 VUs, 20 complete and 0 interrupted iterations
+peak_load   [  18% ] 400/400 VUs  05.4s/30s  500.00 iters/s
+
+running (0m08.6s), 400/400 VUs, 20 complete and 0 interrupted iterations
+peak_load   [  21% ] 400/400 VUs  06.4s/30s  500.00 iters/s
+
+running (0m09.6s), 400/400 VUs, 21 complete and 0 interrupted iterations
+peak_load   [  25% ] 400/400 VUs  07.4s/30s  500.00 iters/s
+
+running (0m10.6s), 400/400 VUs, 21 complete and 0 interrupted iterations
+peak_load   [  28% ] 400/400 VUs  08.4s/30s  500.00 iters/s
+
+running (0m11.6s), 400/400 VUs, 23 complete and 0 interrupted iterations
+peak_load   [  31% ] 400/400 VUs  09.4s/30s  500.00 iters/s
+
+running (0m12.6s), 400/400 VUs, 26 complete and 0 interrupted iterations
+peak_load   [  35% ] 400/400 VUs  10.4s/30s  500.00 iters/s
+
+running (0m13.6s), 400/400 VUs, 29 complete and 0 interrupted iterations
+peak_load   [  38% ] 400/400 VUs  11.4s/30s  500.00 iters/s
+
+running (0m14.6s), 400/400 VUs, 40 complete and 0 interrupted iterations
+peak_load   [  41% ] 400/400 VUs  12.4s/30s  500.00 iters/s
+
+running (0m15.6s), 400/400 VUs, 46 complete and 0 interrupted iterations
+peak_load   [  45% ] 400/400 VUs  13.4s/30s  500.00 iters/s
+
+running (0m16.6s), 400/400 VUs, 50 complete and 0 interrupted iterations
+peak_load   [  48% ] 400/400 VUs  14.4s/30s  500.00 iters/s
+
+running (0m17.6s), 400/400 VUs, 55 complete and 0 interrupted iterations
+peak_load   [  51% ] 400/400 VUs  15.4s/30s  500.00 iters/s
+
+running (0m18.6s), 400/400 VUs, 74 complete and 0 interrupted iterations
+peak_load   [  55% ] 400/400 VUs  16.4s/30s  500.00 iters/s
+
+running (0m19.6s), 400/400 VUs, 129 complete and 0 interrupted iterations
+peak_load   [  58% ] 400/400 VUs  17.4s/30s  500.00 iters/s
+
+running (0m20.6s), 400/400 VUs, 150 complete and 0 interrupted iterations
+peak_load   [  61% ] 400/400 VUs  18.4s/30s  500.00 iters/s
+
+running (0m21.6s), 399/400 VUs, 182 complete and 0 interrupted iterations
+peak_load   [  65% ] 399/400 VUs  19.4s/30s  500.00 iters/s
+
+running (0m22.6s), 400/400 VUs, 232 complete and 0 interrupted iterations
+peak_load   [  68% ] 400/400 VUs  20.4s/30s  500.00 iters/s
+
+running (0m23.6s), 400/400 VUs, 323 complete and 0 interrupted iterations
+peak_load   [  71% ] 400/400 VUs  21.4s/30s  500.00 iters/s
+
+running (0m24.6s), 400/400 VUs, 411 complete and 0 interrupted iterations
+peak_load   [  75% ] 400/400 VUs  22.4s/30s  500.00 iters/s
+
+running (0m25.6s), 400/400 VUs, 443 complete and 0 interrupted iterations
+peak_load   [  78% ] 400/400 VUs  23.4s/30s  500.00 iters/s
+
+running (0m26.6s), 399/400 VUs, 608 complete and 0 interrupted iterations
+peak_load   [  81% ] 399/400 VUs  24.4s/30s  500.00 iters/s
+
+running (0m27.6s), 397/400 VUs, 818 complete and 0 interrupted iterations
+peak_load   [  85% ] 397/400 VUs  25.4s/30s  500.00 iters/s
+
+running (0m28.6s), 396/400 VUs, 1137 complete and 0 interrupted iterations
+peak_load   [  88% ] 396/400 VUs  26.4s/30s  500.00 iters/s
+
+running (0m29.6s), 384/400 VUs, 1351 complete and 0 interrupted iterations
+peak_load   [  91% ] 384/400 VUs  27.4s/30s  500.00 iters/s
+
+running (0m30.6s), 400/400 VUs, 1431 complete and 0 interrupted iterations
+peak_load   [  95% ] 400/400 VUs  28.4s/30s  500.00 iters/s
+
+running (0m31.6s), 400/400 VUs, 1593 complete and 0 interrupted iterations
+peak_load   [  98% ] 400/400 VUs  29.4s/30s  500.00 iters/s
+
+running (0m32.7s), 388/400 VUs, 1661 complete and 0 interrupted iterations
+peak_load ↓ [ 100% ] 400/400 VUs  30s  500.00 iters/s
+
+running (0m33.7s), 323/400 VUs, 1726 complete and 0 interrupted iterations
+peak_load ↓ [ 100% ] 400/400 VUs  30s  500.00 iters/s
+
+running (0m34.6s), 242/400 VUs, 1807 complete and 0 interrupted iterations
+peak_load ↓ [ 100% ] 400/400 VUs  30s  500.00 iters/s
+
+running (0m35.6s), 181/400 VUs, 1868 complete and 0 interrupted iterations
+peak_load ↓ [ 100% ] 400/400 VUs  30s  500.00 iters/s
+
+running (0m36.6s), 109/400 VUs, 1940 complete and 0 interrupted iterations
+peak_load ↓ [ 100% ] 400/400 VUs  30s  500.00 iters/s
+
+running (0m37.6s), 107/400 VUs, 1942 complete and 0 interrupted iterations
+peak_load ↓ [ 100% ] 400/400 VUs  30s  500.00 iters/s
+
+running (0m38.6s), 054/400 VUs, 1995 complete and 0 interrupted iterations
+peak_load ↓ [ 100% ] 400/400 VUs  30s  500.00 iters/s
+
+
+  █ THRESHOLDS 
+
+    checks
+    ✗ 'rate>0.99' rate=93.41%
+
+    http_req_duration
+    ✗ 'p(95)<300' p(95)=30.01s
+
+    rate_limited_429
+    ✓ 'count==0' count=0
+
+    server_errors
+    ✓ 'rate<0.01' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 2049   52.453712/s
+    checks_succeeded...: 93.41% 1914 out of 2049
+    checks_failed......: 6.58%  135 out of 2049
+
+    ✗ status is 200
+      ↳  93% — ✓ 1914 / ✗ 135
+
+    CUSTOM
+    rate_limited_429...............: 0      0/s
+    server_errors..................: 0.00%  0 out of 2049
+
+    HTTP
+    http_req_duration..............: avg=6.33s min=177.88ms med=1.94s max=30.31s p(90)=20.75s p(95)=30.01s
+      { expected_response:true }...: avg=4.66s min=177.88ms med=1.67s max=27.75s p(90)=16.46s p(95)=20.28s
+    http_req_failed................: 6.56%  135 out of 2055
+    http_reqs......................: 2055   52.60731/s
+
+    EXECUTION
+    dropped_iterations.............: 12954  331.618047/s
+    iteration_duration.............: avg=6.35s min=329.69ms med=1.98s max=30.34s p(90)=20.76s p(95)=30.02s
+    iterations.....................: 2049   52.453712/s
+    vus............................: 54     min=0           max=400
+    vus_max........................: 400    min=150         max=400
+
+    NETWORK
+    data_received..................: 1.9 MB 49 kB/s
+    data_sent......................: 713 kB 18 kB/s
+
+
+
+
+running (0m39.1s), 000/400 VUs, 2049 complete and 0 interrupted iterations
+peak_load ✓ [ 100% ] 000/400 VUs  30s  500.00 iters/s

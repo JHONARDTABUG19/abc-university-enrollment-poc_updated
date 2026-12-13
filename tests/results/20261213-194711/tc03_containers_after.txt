@@ -1,0 +1,15 @@
+enrollment-processing-service running
+identity-access-service running
+jaeger running
+kong running
+mock-email-service running
+mock-payment-provider running
+notification-service running
+payment-status-service running
+postgres running
+prometheus running
+redis running
+redpanda running
+student-records-service running
+web-ui running
+course-section-service running

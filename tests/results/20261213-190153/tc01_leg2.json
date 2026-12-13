@@ -1,0 +1,1 @@
+{"delivered": 4, "sent": 4, "failed": 0, "duplicates": 0, "latency_ms": {"min": 2, "p50": 36, "p95": 69, "max": 69}, "by_event_type_for_enrollment": {"enrollment.status.changed": 2, "payment.status.updated": 2}}

@@ -1,0 +1,5 @@
+== Leg 1: 100 concurrent enrollment events (concurrency 10) ==
+Requests accepted and event-producing (HTTP 502 saga rollback): 88 / 100
+
+================ TC01: INCONCLUSIVE ================
+Only 88 of 100 requests produced events (see C:/Users/Jessica Maria Mamuri/Downloads/abc-university-enrollment-poc-updated (1)/abc-university-enrollment-poc/tests/results/20261213-185957/tc01_requests.txt). Check rate limiting / service health.

@@ -1,0 +1,1 @@
+{"delivered": 92, "sent": 92, "failed": 0, "duplicates": 0, "latency_ms": {"min": 2, "p50": 30, "p95": 627, "max": 2598}, "by_event_type_for_enrollment": {"enrollment.status.changed": 92}}

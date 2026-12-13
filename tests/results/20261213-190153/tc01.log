@@ -1,0 +1,21 @@
+== Leg 1: 100 concurrent enrollment events (concurrency 10) ==
+Requests accepted and event-producing (HTTP 502 saga rollback): 92 / 100
+Leg 1:
+{"delivered": 92, "sent": 92, "failed": 0, "duplicates": 0, "latency_ms": {"min": 2, "p50": 30, "p95": 627, "max": 2598}, "by_event_type_for_enrollment": {"enrollment.status.changed": 92}}
+
+== Leg 2: full enrollment + payment lifecycle ==
+Enrollment: ENR-8C2BB3BCFC18
+Leg 2:
+{"delivered": 4, "sent": 4, "failed": 0, "duplicates": 0, "latency_ms": {"min": 2, "p50": 36, "p95": 69, "max": 69}, "by_event_type_for_enrollment": {"enrollment.status.changed": 2, "payment.status.updated": 2}}
+
+Notification consumer group lag after test: 0
+PASS  leg1_all_events_delivered
+PASS  leg1_no_failed_or_duplicate
+FAIL  leg1_p95_lt_200ms
+PASS  leg2_enrollment_events_ge_2
+PASS  leg2_payment_events_ge_2
+PASS  leg2_p95_lt_200ms
+PASS  no_consumer_lag
+
+================ TC01: FAILED ================
+One or more TC-01 checks failed (p95 627 ms, max 2598 ms) - see C:/Users/Jessica Maria Mamuri/Downloads/abc-university-enrollment-poc-updated (1)/abc-university-enrollment-poc/tests/results/20261213-190153/tc01_metrics.json.

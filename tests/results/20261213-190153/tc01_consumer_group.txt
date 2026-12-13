@@ -1,0 +1,10 @@
+GROUP        notification-group
+COORDINATOR  0
+STATE        Stable
+BALANCER     RoundRobinAssigner
+MEMBERS      1
+TOTAL-LAG    0
+
+TOPIC                      PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG   MEMBER-ID                                                  CLIENT-ID             HOST
+enrollment.status.changed  0          184             184             0     notification-service-bc23b5df-c94e-4d2e-ae37-0bd42f14613e  notification-service  172.18.0.9
+payment.status.updated     0          4               4               0     notification-service-bc23b5df-c94e-4d2e-ae37-0bd42f14613e  notification-service  172.18.0.9

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ABC University &middot; Enrollment Portal</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============== LOGIN SCREEN ============== -->
+  <section id="login-screen" class="login-screen">
+    <div class="login-card">
+      <div class="brand">
+        <div class="brand-mark">ABC</div>
+        <div>
+          <h1>ABC University</h1>
+          <p>Enrollment &amp; Student Records Portal</p>
+        </div>
+      </div>
+
+      <form id="login-form" class="login-form">
+        <label>
+          Username
+          <input type="text" id="login-username" autocomplete="username" required />
+        </label>
+        <label>
+          Password
+          <input type="password" id="login-password" autocomplete="current-password" required />
+        </label>
+        <button type="submit" class="btn btn-primary btn-block">Sign in</button>
+        <p id="login-error" class="form-error hidden"></p>
+      </form>
+
+      <div class="demo-accounts">
+        <p class="demo-title">Demo accounts (click to fill in)</p>
+        <div class="demo-grid">
+          <button class="demo-chip" data-user="student1">student1 &middot; Student (active)</button>
+          <button class="demo-chip" data-user="student2">student2 &middot; Student (docs incomplete)</button>
+          <button class="demo-chip" data-user="registrar1">registrar1 &middot; Registrar Staff</button>
+          <button class="demo-chip" data-user="academic1">academic1 &middot; Academic Staff</button>
+          <button class="demo-chip" data-user="accounting1">accounting1 &middot; Accounting Staff</button>
+          <button class="demo-chip" data-user="admin1">admin1 &middot; IT Administrator</button>
+        </div>
+        <p class="demo-hint">Password for every demo account is <code>password123</code>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== APP SHELL ============== -->
+  <div id="app-shell" class="app-shell hidden">
+    <header class="topbar">
+      <div class="topbar-brand">
+        <div class="brand-mark small">ABC</div>
+        <span>Enrollment Portal</span>
+      </div>
+      <nav id="tab-nav" class="tab-nav"></nav>
+      <div class="topbar-user">
+        <span id="user-name" class="user-name"></span>
+        <span id="user-role" class="role-badge"></span>
+        <button id="logout-btn" class="btn btn-ghost">Log out</button>
+      </div>
+    </header>
+
+    <main id="view-root" class="view-root"></main>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="config.js"></script>
+  <script src="api.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

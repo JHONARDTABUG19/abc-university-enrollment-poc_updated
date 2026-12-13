@@ -1,0 +1,23 @@
+{
+  "tc": "tc05",
+  "status": "INCONCLUSIVE",
+  "summary": "Auth and RBAC checks passed (28/28); the rate-limit flood could not reach the limit from this machine - run the k6 abuse test.",
+  "metrics": {
+    "checks_total": 29,
+    "checks_failed": 0,
+    "rate_limit_result": "INCONCLUSIVE",
+    "burst": {
+      "seconds": 9.1,
+      "abuser_total": 1651,
+      "abuser_rps": 182,
+      "abuser_codes": {
+        "200": 1638,
+        "error": 13
+      },
+      "legit_codes": {
+        "200": 34
+      }
+    },
+    "rate_limit_policy": "400/second and 20000/minute per bearer token (gateway/kong.yml)"
+  }
+}

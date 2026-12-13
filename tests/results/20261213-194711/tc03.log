@@ -1,0 +1,16 @@
+== Step 1-2: normal read/write, then record committed state ==
+Committed marker enrollment: ENR-A40541EB038B
+records snapshotted: 193
+== Step 3-4: inject failure (course-section-service killed) and measure recovery ==
+{"service_killed": "course-section-service", "mode": "service", "outage_observed": true, "rto_seconds": 12.57, "downtime_seconds": 8.25, "recovered": true, "isolation_failures_during_outage": {"identity(3001)": 1, "student-records(3002)": 1}}
+== Step 5: verify committed records ==
+No committed record changed or disappeared.
+PASS  outage_observed
+PASS  recovered_automatically
+PASS  rto_lt_30s
+PASS  no_committed_data_lost
+PASS  writes_work_after_recovery
+FAIL  unrelated_services_stayed_up
+
+================ TC03: FAILED ================
+TC-03 check(s) failed (recovery 12.57 s) - see C:/Users/Jessica Maria Mamuri/Downloads/abc-university-enrollment-poc-updated (1)/abc-university-enrollment-poc/tests/results/20261213-194711/tc03_metrics.json.

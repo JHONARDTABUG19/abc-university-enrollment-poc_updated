@@ -1,0 +1,220 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: C:/Users/Jessica Maria Mamuri/Downloads/abc-university-enrollment-poc-updated (1)/abc-university-enrollment-poc/tests/k6/surge-1500rps.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1000 max VUs, 50s max duration (incl. graceful stop):
+              * surge_load: 1500.00 iterations/s for 20s (maxVUs: 400-1000, gracefulStop: 30s)
+
+
+Run          [ 100% ] setup()
+surge_load   [   0% ]
+
+running (01.8s), 0292/0400 VUs, 84 complete and 0 interrupted iterations
+surge_load   [   1% ] 0292/0400 VUs  00.3s/20s  1500.00 iters/s
+
+running (02.8s), 0414/0415 VUs, 435 complete and 0 interrupted iterations
+surge_load   [   6% ] 0414/0415 VUs  01.3s/20s  1500.00 iters/s
+
+running (03.8s), 0439/0492 VUs, 608 complete and 0 interrupted iterations
+surge_load   [  11% ] 0439/0492 VUs  02.3s/20s  1500.00 iters/s
+
+running (04.8s), 0501/0506 VUs, 752 complete and 0 interrupted iterations
+surge_load   [  16% ] 0501/0506 VUs  03.3s/20s  1500.00 iters/s
+
+running (05.8s), 0499/0537 VUs, 964 complete and 0 interrupted iterations
+surge_load   [  22% ] 0499/0537 VUs  04.3s/20s  1500.00 iters/s
+
+running (06.8s), 0564/0564 VUs, 1155 complete and 0 interrupted iterations
+surge_load   [  26% ] 0564/0564 VUs  05.3s/20s  1500.00 iters/s
+
+running (07.8s), 0603/0606 VUs, 1380 complete and 0 interrupted iterations
+surge_load   [  31% ] 0603/0606 VUs  06.3s/20s  1500.00 iters/s
+
+running (08.8s), 0627/0633 VUs, 1629 complete and 0 interrupted iterations
+surge_load   [  37% ] 0627/0633 VUs  07.3s/20s  1500.00 iters/s
+
+running (09.8s), 0663/0666 VUs, 1965 complete and 0 interrupted iterations
+surge_load   [  41% ] 0663/0666 VUs  08.3s/20s  1500.00 iters/s
+
+running (10.8s), 0609/0678 VUs, 2387 complete and 0 interrupted iterations
+surge_load   [  46% ] 0609/0678 VUs  09.3s/20s  1500.00 iters/s
+
+running (11.8s), 0675/0682 VUs, 2634 complete and 0 interrupted iterations
+surge_load   [  51% ] 0675/0682 VUs  10.3s/20s  1500.00 iters/s
+
+running (12.8s), 0676/0694 VUs, 3040 complete and 0 interrupted iterations
+surge_load   [  56% ] 0676/0694 VUs  11.3s/20s  1500.00 iters/s
+
+running (13.8s), 0709/0715 VUs, 3453 complete and 0 interrupted iterations
+surge_load   [  61% ] 0709/0715 VUs  12.3s/20s  1500.00 iters/s
+
+running (14.8s), 0695/0730 VUs, 3838 complete and 0 interrupted iterations
+surge_load   [  67% ] 0695/0730 VUs  13.3s/20s  1500.00 iters/s
+
+running (15.8s), 0766/0773 VUs, 4136 complete and 0 interrupted iterations
+surge_load   [  71% ] 0766/0773 VUs  14.3s/20s  1500.00 iters/s
+
+running (16.9s), 0803/0814 VUs, 4471 complete and 0 interrupted iterations
+surge_load   [  77% ] 0803/0814 VUs  15.4s/20s  1500.00 iters/s
+
+running (17.8s), 0655/0817 VUs, 4772 complete and 0 interrupted iterations
+surge_load   [  82% ] 0655/0817 VUs  16.3s/20s  1500.00 iters/s
+
+running (18.9s), 0618/0819 VUs, 5067 complete and 0 interrupted iterations
+surge_load   [  87% ] 0618/0819 VUs  17.4s/20s  1500.00 iters/s
+
+running (19.8s), 0743/0819 VUs, 5286 complete and 0 interrupted iterations
+surge_load   [  91% ] 0743/0819 VUs  18.3s/20s  1500.00 iters/s
+
+running (20.8s), 0812/0824 VUs, 5632 complete and 0 interrupted iterations
+surge_load   [  96% ] 0812/0824 VUs  19.3s/20s  1500.00 iters/s
+
+running (21.8s), 0625/0829 VUs, 6158 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (22.8s), 0416/0829 VUs, 6367 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (23.8s), 0414/0829 VUs, 6369 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (24.8s), 0393/0829 VUs, 6390 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (25.8s), 0376/0829 VUs, 6407 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (26.8s), 0267/0829 VUs, 6516 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (27.8s), 0193/0829 VUs, 6590 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (28.8s), 0193/0829 VUs, 6590 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (29.8s), 0193/0829 VUs, 6590 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (30.8s), 0193/0829 VUs, 6590 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (31.8s), 0193/0829 VUs, 6590 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (32.8s), 0193/0829 VUs, 6590 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (33.8s), 0168/0829 VUs, 6615 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (34.8s), 0165/0829 VUs, 6618 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (35.8s), 0162/0829 VUs, 6621 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (36.8s), 0158/0829 VUs, 6625 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (37.8s), 0156/0829 VUs, 6627 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (38.8s), 0154/0829 VUs, 6629 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (39.8s), 0152/0829 VUs, 6631 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (40.8s), 0151/0829 VUs, 6632 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (41.8s), 0151/0829 VUs, 6632 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (42.8s), 0151/0829 VUs, 6632 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (43.8s), 0151/0829 VUs, 6632 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (44.8s), 0151/0829 VUs, 6632 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (45.8s), 0149/0829 VUs, 6634 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (46.8s), 0148/0829 VUs, 6635 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (47.8s), 0147/0829 VUs, 6636 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (48.8s), 0145/0829 VUs, 6638 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (49.8s), 0144/0829 VUs, 6639 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (50.8s), 0144/0829 VUs, 6639 complete and 0 interrupted iterations
+surge_load ↓ [ 100% ] 0720/0828 VUs  20s  1500.00 iters/s
+
+running (51.7s), 0000/0829 VUs, 6639 complete and 144 interrupted iterations
+surge_load ✓ [ 100% ] 0144/0829 VUs  20s  1500.00 iters/s
+
+
+  █ THRESHOLDS 
+
+    checks
+    ✗ 'rate>0.95' rate=10.04%
+
+    rate_limited_429
+    ✓ 'count==0' count=0
+
+    server_errors
+    ✓ 'rate<0.01' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 6639   128.426195/s
+    checks_succeeded...: 10.04% 667 out of 6639
+    checks_failed......: 89.95% 5972 out of 6639
+
+    ✗ status is 200
+      ↳  10% — ✓ 667 / ✗ 5972
+
+    CUSTOM
+    rate_limited_429...............: 0      0/s
+    server_errors..................: 0.00%  0 out of 6639
+
+    HTTP
+    http_req_duration..............: avg=1.19s min=0s      med=0s       max=47.05s p(90)=791.99ms p(95)=8.02s 
+      { expected_response:true }...: avg=9.24s min=24.54ms med=7.54s    max=25.3s  p(90)=19.15s   p(95)=23.97s
+    http_req_failed................: 89.87% 5972 out of 6645
+    http_reqs......................: 6645   128.54226/s
+
+    EXECUTION
+    dropped_iterations.............: 23081  446.483658/s
+    iteration_duration.............: avg=1.75s min=998.6µs med=643.39ms max=47.26s p(90)=1.57s    p(95)=8.02s 
+    iterations.....................: 6639   128.426195/s
+    vus............................: 144    min=0            max=803
+    vus_max........................: 829    min=400          max=829
+
+    NETWORK
+    data_received..................: 671 kB 13 kB/s
+    data_sent......................: 299 kB 5.8 kB/s
+
+
+
+
+running (51.7s), 0000/0829 VUs, 6639 complete and 144 interrupted iterations
+surge_load ✓ [ 100% ] 0144/0829 VUs  20s  1500.00 iters/s

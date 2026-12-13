@@ -1,0 +1,1 @@
+{"service_killed": "course-section-service", "mode": "service", "outage_observed": true, "rto_seconds": 12.57, "downtime_seconds": 8.25, "recovered": true, "isolation_failures_during_outage": {"identity(3001)": 1, "student-records(3002)": 1}}

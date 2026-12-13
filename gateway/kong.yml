@@ -1,0 +1,99 @@
+_format_version: "3.0"
+_transform: true
+
+services:
+  - name: identity-access-service
+    url: http://identity-access-service:3001
+    routes:
+      - name: auth-route
+        paths:
+          - /api/v1/auth
+          - /api/v1/users
+          - /api/v1/audit-logs
+        strip_path: false
+
+  - name: student-records-service
+    url: http://student-records-service:3002
+    routes:
+      - name: students-route
+        paths:
+          - /api/v1/students
+        strip_path: false
+
+  - name: course-section-service
+    url: http://course-section-service:3003
+    routes:
+      - name: sections-route
+        paths:
+          - /api/v1/sections
+        strip_path: false
+
+  - name: enrollment-processing-service
+    url: http://enrollment-processing-service:3004
+    routes:
+      - name: enrollments-route
+        paths:
+          - /api/v1/enrollments
+        strip_path: false
+
+  - name: payment-status-service
+    url: http://payment-status-service:3005
+    routes:
+      - name: payments-route
+        paths:
+          - /api/v1/payments
+        strip_path: false
+
+  - name: notification-service
+    url: http://notification-service:3006
+    routes:
+      - name: notifications-route
+        paths:
+          - /api/v1/notifications
+        strip_path: false
+
+plugins:
+  # Per-user limiting (ADD Sec. 9.2 H5): requests are counted per Authorization bearer token, so one
+  # abusive session is throttled with HTTP 429 while other students are unaffected. Requests with no
+  # token fall back to per-client-IP counting. Limits sit above the per-user share of the 1,500 RPS
+  # surge test (6 test accounts -> ~250 RPS each) but below a single-account flood.
+  - name: rate-limiting
+    config:
+      second: 400
+      minute: 20000
+      limit_by: header
+      header_name: Authorization
+      policy: local
+      hide_client_headers: false
+  # Exposes gateway request/latency/status metrics at http://localhost:8001/metrics for Prometheus.
+  - name: prometheus
+    config:
+      per_consumer: false
+      status_code_metrics: true
+      latency_metrics: true
+  - name: correlation-id
+    config:
+      header_name: X-Trace-Id
+      generator: uuid
+      echo_downstream: true
+  # Lets the Student Portal / Staff Interface (served from its own origin on
+  # port 8080) call this gateway from the browser during local demos.
+  - name: cors
+    config:
+      origins:
+        - "*"
+      methods:
+        - GET
+        - POST
+        - PATCH
+        - PUT
+        - DELETE
+        - OPTIONS
+      headers:
+        - Accept
+        - Content-Type
+        - Authorization
+        - X-Trace-Id
+        - Idempotency-Key
+      credentials: false
+      max_age: 3600

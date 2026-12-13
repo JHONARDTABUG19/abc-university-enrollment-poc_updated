@@ -1,0 +1,27 @@
+{
+  "tc": "tc03",
+  "status": "FAILED",
+  "summary": "TC-03 check(s) failed (recovery 12.57 s) - see C:/Users/Jessica Maria Mamuri/Downloads/abc-university-enrollment-poc-updated (1)/abc-university-enrollment-poc/tests/results/20261213-194711/tc03_metrics.json.",
+  "metrics": {
+    "probe": {
+      "service_killed": "course-section-service",
+      "mode": "service",
+      "outage_observed": true,
+      "rto_seconds": 12.57,
+      "downtime_seconds": 8.25,
+      "recovered": true,
+      "isolation_failures_during_outage": {
+        "identity(3001)": 1,
+        "student-records(3002)": 1
+      }
+    },
+    "checks": {
+      "outage_observed": true,
+      "recovered_automatically": true,
+      "rto_lt_30s": true,
+      "no_committed_data_lost": true,
+      "writes_work_after_recovery": true,
+      "unrelated_services_stayed_up": false
+    }
+  }
+}

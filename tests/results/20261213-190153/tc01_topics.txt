@@ -1,0 +1,65 @@
+SUMMARY
+=======
+NAME        enrollment.status.changed
+PARTITIONS  1
+REPLICAS    1
+
+CONFIGS
+=======
+KEY                                   VALUE       SOURCE
+cleanup.policy                        delete      DEFAULT_CONFIG
+compression.type                      producer    DEFAULT_CONFIG
+flush.bytes                           262144      DEFAULT_CONFIG
+flush.ms                              100         DEFAULT_CONFIG
+initial.retention.local.target.bytes  -1          DEFAULT_CONFIG
+initial.retention.local.target.ms     -1          DEFAULT_CONFIG
+max.message.bytes                     1048576     DEFAULT_CONFIG
+message.timestamp.type                CreateTime  DEFAULT_CONFIG
+redpanda.remote.delete                true        DEFAULT_CONFIG
+redpanda.remote.read                  false       DEFAULT_CONFIG
+redpanda.remote.write                 false       DEFAULT_CONFIG
+retention.bytes                       -1          DEFAULT_CONFIG
+retention.local.target.bytes          -1          DEFAULT_CONFIG
+retention.local.target.ms             86400000    DEFAULT_CONFIG
+retention.ms                          604800000   DEFAULT_CONFIG
+segment.bytes                         134217728   DEFAULT_CONFIG
+segment.ms                            1209600000  DEFAULT_CONFIG
+write.caching                         true        DEFAULT_CONFIG
+
+PARTITIONS
+==========
+PARTITION  LEADER  EPOCH  REPLICAS  LOG-START-OFFSET  HIGH-WATERMARK
+0          0       1      [0]       0                 184
+
+SUMMARY
+=======
+NAME        payment.status.updated
+PARTITIONS  1
+REPLICAS    1
+
+CONFIGS
+=======
+KEY                                   VALUE       SOURCE
+cleanup.policy                        delete      DEFAULT_CONFIG
+compression.type                      producer    DEFAULT_CONFIG
+flush.bytes                           262144      DEFAULT_CONFIG
+flush.ms                              100         DEFAULT_CONFIG
+initial.retention.local.target.bytes  -1          DEFAULT_CONFIG
+initial.retention.local.target.ms     -1          DEFAULT_CONFIG
+max.message.bytes                     1048576     DEFAULT_CONFIG
+message.timestamp.type                CreateTime  DEFAULT_CONFIG
+redpanda.remote.delete                true        DEFAULT_CONFIG
+redpanda.remote.read                  false       DEFAULT_CONFIG
+redpanda.remote.write                 false       DEFAULT_CONFIG
+retention.bytes                       -1          DEFAULT_CONFIG
+retention.local.target.bytes          -1          DEFAULT_CONFIG
+retention.local.target.ms             86400000    DEFAULT_CONFIG
+retention.ms                          604800000   DEFAULT_CONFIG
+segment.bytes                         134217728   DEFAULT_CONFIG
+segment.ms                            1209600000  DEFAULT_CONFIG
+write.caching                         true        DEFAULT_CONFIG
+
+PARTITIONS
+==========
+PARTITION  LEADER  EPOCH  REPLICAS  LOG-START-OFFSET  HIGH-WATERMARK
+0          0       1      [0]       0                 4
